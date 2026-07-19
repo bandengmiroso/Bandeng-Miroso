@@ -1,2 +1,2 @@
 # Bandeng-Miroso
-Produsen spesialis otak-otak bandeng original. Ready tiap hari. Online maupun Offline 
+Produsen spesialis Otak-otak Bandeng Original. Ready tiap hari. Online maupun Offline 
